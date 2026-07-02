@@ -1,0 +1,41 @@
+﻿# Commercial game data and generated packages
+*.iso
+*.ISO
+*.cso
+*.CSO
+*.rar
+*.zip
+*.7z
+*.DNS
+*.dns
+*.BIN
+*.bin
+*.EDAT
+*.edat
+*.CPK
+*.cpk
+*.GIM
+*.gim
+
+# Extracted/rebuilt assets
+original/
+extracted/
+decrypted/
+builds/
+working/
+tmp/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.at3
+*.awb
+*.pmf
+
+# Python/cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local logs
+*.log
